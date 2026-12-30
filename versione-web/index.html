@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><title>Radici e Ruggine</title>
+<meta name="claude:search" content="Radici e Ruggine: gioco survival zombi 3D in terza persona, low poly con contorni a inchiostro, in italiano. Si fruga, si gestiscono fame, ferite e infezione, si modificano le armi, si coltiva e si costruiscono basi in una torre d'acqua, una sequoia cava, un faro o dove si vuole. Ricorda Project Zomboid ed Escape from Tarkov in versione cartoon fantasy.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800;900&display=swap">
+<link rel="stylesheet" href="style.css"></head><body>
+<canvas id="c"></canvas><div id="fade"></div><div id="floats"></div>
+<div id="hud">
+  <div id="tl"><div id="dayb"></div><div id="clock"></div><div id="quest"></div></div>
+  <canvas id="comp" width="880" height="80"></canvas>
+  <div id="mood"></div>
+  <div id="bl"><div id="hbody"></div><div id="vits"><div><span>Fame</span><i><u id="v-food"></u></i></div><div><span>Sete</span><i><u id="v-water"></u></i></div><div><span>Riposo</span><i><u id="v-energy"></u></i></div><div><span>Fiato</span><i><u id="v-stam"></u></i></div></div></div>
+  <div id="br"><div id="weap"></div><div id="wsl"></div></div>
+  <div id="cross"><i></i><i></i><i></i><i></i><s></s></div><div id="rbar" hidden><u></u></div>
+  <div id="prompt" hidden></div><div id="log"></div><div id="cap"></div><div id="daybig"></div>
+</div>
+<div id="tc"><div id="stick"><i></i></div>
+  <button data-b="pause" aria-label="Pausa">II</button><button data-b="bag">Zaino</button><button data-b="build">Base</button><button data-b="light">Luce</button><button data-b="heal">Cura</button><button data-b="swap">Arma</button>
+  <button data-b="fire">Colpisci</button><button data-b="aim">Mira</button><button data-b="use">Usa</button><button data-b="rel">Ricarica</button><button data-b="jump">Salta</button><button data-b="crouch">Giù</button></div>
+<div id="panel" hidden><nav id="tabs"></nav><div id="pbody"></div></div>
+<div id="dlg" hidden><div id="dlgb"></div></div>
+<div id="menu" hidden><div class="mbox"><h1>Radici<br>e Ruggine</h1><p>Una torre d'acqua, una sequoia cava, un faro spento. Scegli dove resistere.</p>
+  <button class="start" id="b-cont" hidden>Continua</button><button class="start" id="b-new">Nuova partita</button>
+  <div class="ql"><span>Grafica</span><button data-q="bassa">Bassa</button><button data-q="media">Media</button><button data-q="alta">Alta</button></div></div></div>
+<div id="pause" hidden><div class="pbox"><h2>In pausa</h2><div class="acts"><button class="btn pri" id="b-res">Riprendi</button><button class="btn" id="b-menu">Salva e torna al menu</button></div>
+  <label>Volume <input type="range" id="vol" min="0" max="100" value="70"></label><label>Sensibilità <input type="range" id="sens" min="30" max="250" value="100"></label>
+  <div class="ql"><span>Grafica</span><button data-q="bassa">Bassa</button><button data-q="media">Media</button><button data-q="alta">Alta</button></div>
+  <div class="keys"><div><kbd>WASD</kbd> muovi</div><div><kbd>Maiusc</kbd> corri</div><div><kbd>C</kbd> accovacciati</div><div><kbd>Spazio</kbd> salta</div><div><kbd>Clic</kbd> colpisci o spara</div><div><kbd>Clic destro</kbd> mira</div><div><kbd>R</kbd> ricarica o ruota</div><div><kbd>1 2 3</kbd> armi</div><div><kbd>E</kbd> interagisci</div><div><kbd>F</kbd> torcia</div><div><kbd>Q</kbd> curati</div><div><kbd>Z</kbd> mangia <kbd>X</kbd> bevi</div><div><kbd>Tab</kbd> zaino</div><div><kbd>N</kbd> creazione</div><div><kbd>B</kbd> costruisci</div><div><kbd>H</kbd> salute <kbd>M</kbd> mappa</div><div><kbd>Rotella</kbd> distanza della visuale</div></div></div></div>
+<div id="load"><h1>Radici<br>e Ruggine</h1><p>Il bosco sta crescendo…</p></div>
+<script src="js/three.min.js"></script><script src="js/data.js"></script><script src="js/gfx.js"></script><script src="js/world.js"></script><script src="js/audio.js"></script><script src="js/game.js"></script><script src="js/render.js"></script><script src="js/ui.js"></script><script src="js/main.js"></script>
+</body></html>

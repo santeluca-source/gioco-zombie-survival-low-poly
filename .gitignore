@@ -1,0 +1,9 @@
+.godot/
+build/
+assets/raw.*
+.env*
+*.pem
+*.key
+*.log
+*.tmp
+node_modules/

@@ -1,0 +1,70 @@
+config_version=5
+
+[application]
+
+config/name="Radici e Ruggine"
+config/version="1.0.0"
+config/description="Survival zombi in terza persona"
+run/main_scene="res://main.tscn"
+config/features=PackedStringArray("4.5", "Forward Plus")
+boot_splash/bg_color=Color(0.055, 0.047, 0.043, 1)
+boot_splash/show_image=false
+config/icon="res://assets/icon.png"
+config/windows_native_icon="res://assets/icon.ico"
+config/use_custom_user_dir=true
+config/custom_user_dir_name="RadiciERuggine"
+
+[autoload]
+
+Snd="*res://scripts/sound.gd"
+W="*res://scripts/world.gd"
+G="*res://scripts/game.gd"
+V="*res://scripts/view.gd"
+UI="*res://scripts/ui.gd"
+
+[debug]
+
+gdscript/warnings/enable=true
+gdscript/warnings/integer_division=0
+gdscript/warnings/shadowed_variable=0
+gdscript/warnings/shadowed_global_identifier=0
+gdscript/warnings/static_called_on_instance=0
+gdscript/warnings/narrowing_conversion=0
+gdscript/warnings/incompatible_ternary=0
+gdscript/warnings/confusable_local_declaration=0
+
+[display]
+
+window/size/viewport_width=1600
+window/size/viewport_height=900
+window/size/mode=0
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[gui]
+
+theme/custom_font="res://assets/Montserrat.ttf"
+
+[rendering]
+
+renderer/rendering_method="forward_plus"
+textures/vram_compression/import_etc2_astc=false
+lights_and_shadows/directional_shadow/size=4096
+lights_and_shadows/directional_shadow/soft_shadow_filter_quality=2
+environment/defaults/default_clear_color=Color(0.05, 0.05, 0.06, 1)
+rendering_device/fallback_to_opengl3=true
+
+[shader_globals]
+
+player_pos={
+"type": "vec3",
+"value": Vector3(0, 0, 0)
+}
+wind={
+"type": "float",
+"value": 1.0
+}
+wet={
+"type": "float",
+"value": 0.0
+}

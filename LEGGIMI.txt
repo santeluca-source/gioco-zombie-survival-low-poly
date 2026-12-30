@@ -1,0 +1,30 @@
+RADICI E RUGGINE
+
+AVVIO
+  Windows: estrai la cartella e apri RadiciERuggine.exe.
+    L'eseguibile non è firmato: se compare "PC protetto da Windows",
+    scegli "Ulteriori informazioni" e poi "Esegui comunque".
+  Linux: chmod +x RadiciERuggine.x86_64 && ./RadiciERuggine.x86_64
+  Serve Vulkan; se manca, il gioco passa da solo a OpenGL.
+  Se la grafica dà problemi: RadiciERuggine.exe --rendering-method gl_compatibility
+
+COMANDI (si cambiano dal menu Comandi; c'è anche il supporto per il gamepad)
+  WASD muovi     Maiusc corri     Spazio salta     C accovacciati
+  Clic colpisci o spara     Clic destro mira     R ricarica o ruota
+  1 arma lunga   2 pistola        3 mischia        G cambia arma
+  E usa          F torcia         Q cura rapida    Z mangia, X bevi
+  Tab zaino      H salute         N creazione      B costruisci
+  M mappa        J obiettivi      K abilità        Esc pausa
+
+SCAV
+  Girano in gruppo tra i luoghi, frugano e combattono contro i morti.
+  Alcuni avvertono prima di sparare: allontanati e non mirare.
+  Quando cadono lasciano l'arma che impugnavano.
+  Dal secondo giorno il loro capo, il Rottamaio, sta al garage con due guardie.
+
+SALVATAGGI
+  Windows: %APPDATA%\RadiciERuggine
+  Linux:   ~/.local/share/RadiciERuggine
+
+Realizzato con Godot Engine (licenza MIT, https://godotengine.org/license).
+Carattere Montserrat, licenza SIL Open Font (Montserrat-OFL.txt).
